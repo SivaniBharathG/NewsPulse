@@ -1,0 +1,5 @@
+{
+  "name": "NewsPulse",
+  "description": "An intelligent multi-agent system for executives that filters noise, performs real-time research, and generates citation-backed reports.",
+  "requestFramePermissions": []
+}
